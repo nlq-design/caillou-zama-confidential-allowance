@@ -1,0 +1,48 @@
+{
+  "chainId": 97,
+  "operator": "0xA9FDbD4922df50B5Dd674d1fd3a9E4515af4B625",
+  "reader": "0xaEDC003765078B746EFB02cBbDc4F78C70700934",
+  "steps": [
+    {
+      "name": "deploy submitted",
+      "hash": "0xd12ed333b4468ba619690124d0f8a8e9dd842bf3169175accf54d46572d59db6"
+    },
+    {
+      "name": "deploy confirmed",
+      "hash": "0xd12ed333b4468ba619690124d0f8a8e9dd842bf3169175accf54d46572d59db6",
+      "block": 149986999
+    },
+    {
+      "name": "initialize submitted",
+      "hash": "0xd62fb24daa49561844246bf9b9bea80b2cc9278b12e4ead8e428346586fc854f"
+    },
+    {
+      "name": "initialize confirmed",
+      "hash": "0xd62fb24daa49561844246bf9b9bea80b2cc9278b12e4ead8e428346586fc854f",
+      "block": 149987040
+    },
+    {
+      "name": "evaluate submitted",
+      "hash": "0x7e066a32307e3788702ab36d2e91a87004cada9b93a067df1e63980cf09c3320"
+    },
+    {
+      "name": "evaluate confirmed",
+      "hash": "0x7e066a32307e3788702ab36d2e91a87004cada9b93a067df1e63980cf09c3320",
+      "block": 149987087
+    },
+    {
+      "name": "request ID",
+      "id": "0xdb52abfc81d81ca5ba7547293e2c2dc715e50db2f619bd916ab71f43dd4fc27d"
+    },
+    {
+      "name": "reviewer permit signed",
+      "primaryType": "UserDecryptRequestVerification"
+    },
+    {
+      "name": "live browser approved",
+      "result": "APPROVED · authorized live FHE decryption"
+    }
+  ],
+  "status": "confirmed",
+  "contract": "0x21EEF5A325cd34cd1cc9B53b50A28987E58Cf9e8"
+}

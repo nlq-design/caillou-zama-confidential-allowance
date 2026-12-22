@@ -1,0 +1,156 @@
+{
+  "chainId": 97,
+  "contract": "0x93F12d27Ac279F764bf31072045F35B1918295Ff",
+  "operator": "0xA9FDbD4922df50B5Dd674d1fd3a9E4515af4B625",
+  "reader": "0xaEDC003765078B746EFB02cBbDc4F78C70700934",
+  "third": "0x1f237BbdB12019Dc5e80D91477C61AEb50637Dc1",
+  "synthetic": true,
+  "tests": [
+    {
+      "operation": "encrypt policy",
+      "status": "success",
+      "handle": "0x74dbd03dd67ea8633f688a502829eff2a7e5132f900000000000000000610500",
+      "proofBytes": 230
+    },
+    {
+      "operation": "setPolicy",
+      "status": "submitted",
+      "hash": "0x1372b5d4aedc3425822c7934575588d7a0d72782d6908ba11446bbdc9c965de4"
+    },
+    {
+      "operation": "policy initialized",
+      "status": "confirmed",
+      "hash": "0x1372b5d4aedc3425822c7934575588d7a0d72782d6908ba11446bbdc9c965de4",
+      "block": 149983529
+    },
+    {
+      "operation": "evaluate",
+      "status": "submitted",
+      "hash": "0xe4e11c5befe313fc3abc860043c07f12b963fd7613596e5e84a58c4dfcfea420"
+    },
+    {
+      "operation": "evaluation",
+      "status": "confirmed",
+      "id": "0xaa0ce39a4bf1b270f91d2bea1eea9a592a15e51f519c8361948619d6adf035ee",
+      "syntheticAmount": 75,
+      "expected": true,
+      "handle": "0x5f4c538ef08115c40529d6895493dfc28b61ab88dbff00000000000000610000",
+      "hash": "0xe4e11c5befe313fc3abc860043c07f12b963fd7613596e5e84a58c4dfcfea420",
+      "block": 149983548
+    },
+    {
+      "operation": "evaluate",
+      "status": "submitted",
+      "hash": "0x1159b93c3d9fe7f454158ceee7c6eee723fa0047f15d98f8a618b97cab3c1e93"
+    },
+    {
+      "operation": "evaluation",
+      "status": "confirmed",
+      "id": "0xbb28bc436bc8793183231781e1be10e6ba7fbbd619beeb089c06dc154c18ae29",
+      "syntheticAmount": 26,
+      "expected": false,
+      "handle": "0xb82c23d8b9b0b4a6f52e31f7b528095b71fce3ea14ff00000000000000610000",
+      "hash": "0x1159b93c3d9fe7f454158ceee7c6eee723fa0047f15d98f8a618b97cab3c1e93",
+      "block": 149983559
+    },
+    {
+      "operation": "evaluate",
+      "status": "submitted",
+      "hash": "0xd4b740f39d96802f43731ee143d6455eda6cbcce95c2de2aed60ecf030ec8152"
+    },
+    {
+      "operation": "evaluation",
+      "status": "confirmed",
+      "id": "0xaf991344b62da123a8c378aa30cea1c99f920ef2e46ea5ec5397b9f6e52d883b",
+      "syntheticAmount": 25,
+      "expected": true,
+      "handle": "0xd978d41bffe98300ea57da17b56d68f186a20590a5ff00000000000000610000",
+      "hash": "0xd4b740f39d96802f43731ee143d6455eda6cbcce95c2de2aed60ecf030ec8152",
+      "block": 149983580
+    },
+    {
+      "operation": "evaluate",
+      "status": "submitted",
+      "hash": "0x21923fb4c0b154b13d0b17ef09f749677d66ab120df72563eb8565d3e610a3e5"
+    },
+    {
+      "operation": "evaluation",
+      "status": "confirmed",
+      "id": "0xf7278aa11b01f05f501a0a85b69cbf47d09e8535804fbaa0bed1b008634c4cf0",
+      "syntheticAmount": 1,
+      "expected": false,
+      "handle": "0x276d8f9e97c6021b7f867675dd912e7bde8d900fd0ff00000000000000610000",
+      "hash": "0x21923fb4c0b154b13d0b17ef09f749677d66ab120df72563eb8565d3e610a3e5",
+      "block": 149983599
+    },
+    {
+      "operation": "evaluate",
+      "status": "submitted",
+      "hash": "0xb9449ba1a1fa080ce30727e13c03c6ceff44cde9cb4776e333e4675973340a30"
+    },
+    {
+      "operation": "evaluation",
+      "status": "confirmed",
+      "id": "0x73ab8e7b52fbfe6dccec15f5e3b0df5214b691e2053158818a352786ab144343",
+      "syntheticAmount": 0,
+      "expected": false,
+      "handle": "0x8a44ce38a80630bc42d676ea04853d049574cb399bff00000000000000610000",
+      "hash": "0xb9449ba1a1fa080ce30727e13c03c6ceff44cde9cb4776e333e4675973340a30",
+      "block": 149983610
+    },
+    {
+      "operation": "reader decrypt receipt",
+      "id": "0xaa0ce39a4bf1b270f91d2bea1eea9a592a15e51f519c8361948619d6adf035ee",
+      "expected": true,
+      "actual": true,
+      "status": "pass"
+    },
+    {
+      "operation": "reader decrypt receipt",
+      "id": "0xbb28bc436bc8793183231781e1be10e6ba7fbbd619beeb089c06dc154c18ae29",
+      "expected": false,
+      "actual": false,
+      "status": "pass"
+    },
+    {
+      "operation": "reader decrypt receipt",
+      "id": "0xaf991344b62da123a8c378aa30cea1c99f920ef2e46ea5ec5397b9f6e52d883b",
+      "expected": true,
+      "actual": true,
+      "status": "pass"
+    },
+    {
+      "operation": "reader decrypt receipt",
+      "id": "0xf7278aa11b01f05f501a0a85b69cbf47d09e8535804fbaa0bed1b008634c4cf0",
+      "expected": false,
+      "actual": false,
+      "status": "pass"
+    },
+    {
+      "operation": "reader decrypt receipt",
+      "id": "0x73ab8e7b52fbfe6dccec15f5e3b0df5214b691e2053158818a352786ab144343",
+      "expected": false,
+      "actual": false,
+      "status": "pass"
+    },
+    {
+      "operation": "reader-budget",
+      "status": "pass",
+      "error": {
+        "name": "NotEntitledError",
+        "code": "NOT_ENTITLED",
+        "message": "Account 0xaEDC003765078B746EFB02cBbDc4F78C70700934 is not entitled to decrypt encrypted value 0xe393e596ba70497a2e471ccc98f3b48011f346bfb5ff00000000000000610500 on contract 0x93F12d27Ac279F764bf31072045F35B1918295Ff. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value."
+      }
+    },
+    {
+      "operation": "unrelated-receipt",
+      "status": "pass",
+      "error": {
+        "name": "NotEntitledError",
+        "code": "NOT_ENTITLED",
+        "message": "Account 0x1f237BbdB12019Dc5e80D91477C61AEb50637Dc1 is not entitled to decrypt encrypted value 0x5f4c538ef08115c40529d6895493dfc28b61ab88dbff00000000000000610000 on contract 0x93F12d27Ac279F764bf31072045F35B1918295Ff. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value."
+      }
+    }
+  ],
+  "status": "confirmed"
+}

@@ -1,0 +1,13 @@
+{
+  "chainId": 97,
+  "operator": "0xA9FDbD4922df50B5Dd674d1fd3a9E4515af4B625",
+  "reader": "0xaEDC003765078B746EFB02cBbDc4F78C70700934",
+  "hash": "0xf9fe9e8720c8002d93eb2083c2196ba079f82807d3cbd091ff3f41b1636ae708",
+  "expectedContract": "0x93F12d27Ac279F764bf31072045F35B1918295Ff",
+  "artifactSha256": "00a51c69a906b282af5c7b4c12a2b00e26f585c0093e20b7f02e237079f0f0dd",
+  "status": "confirmed",
+  "block": 149983257,
+  "contract": "0x93F12d27Ac279F764bf31072045F35B1918295Ff",
+  "gasUsed": "859441",
+  "feeTBNB": "0.0000859441"
+}

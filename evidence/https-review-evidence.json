@@ -1,0 +1,16 @@
+{
+  "chainId": 97,
+  "operator": "0xA9FDbD4922df50B5Dd674d1fd3a9E4515af4B625",
+  "reader": "0xaEDC003765078B746EFB02cBbDc4F78C70700934",
+  "steps": [
+    {
+      "name": "reviewer permit signed",
+      "primaryType": "UserDecryptRequestVerification"
+    },
+    {
+      "name": "live HTTPS browser approved",
+      "result": "APPROVED · authorized live FHE decryption"
+    }
+  ],
+  "status": "confirmed"
+}

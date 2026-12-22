@@ -1,0 +1,32 @@
+{
+  "chainId": 97,
+  "contract": "0x93F12d27Ac279F764bf31072045F35B1918295Ff",
+  "readOnly": true,
+  "checks": [
+    {
+      "name": "duplicate request",
+      "status": "pass",
+      "error": "DuplicateRequest",
+      "message": "execution reverted (unknown custom error)"
+    },
+    {
+      "name": "reset policy",
+      "status": "pass",
+      "error": "PolicyAlreadySet",
+      "message": "execution reverted (unknown custom error)"
+    },
+    {
+      "name": "unauthorized operator",
+      "status": "pass",
+      "error": "NotOperator",
+      "message": "execution reverted (unknown custom error)"
+    },
+    {
+      "name": "proof bound to different sender",
+      "status": "pass",
+      "error": "CALL_EXCEPTION",
+      "message": "execution reverted (unknown custom error)"
+    }
+  ],
+  "status": "confirmed"
+}
