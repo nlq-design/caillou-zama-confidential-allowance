@@ -8,6 +8,8 @@ This is a test-only confidential policy receipt prototype. It is not a wallet, c
 Open web/index.html via a static HTTP server, then select Verify live evidence. The verifier checks the chain ID, code, immutable roles, initialized policy, sender, target, transaction value, method and block of the deployed contract and its six subsequent transactions, and the five exact encrypted decision handles, plus eleven on-chain ACL permissions. No wallet or signing required. All test inputs are fictional; saved decryption results are labelled as such, not recomputed by the static verifier.
 Run node web/test-verifier.cjs with Node 22+ for a real public RPC test and a negative tampered-handle replay.
 
+[Watch the 2:43 pitch](https://nlq-design.github.io/caillou-zama-confidential-allowance/pitch/) · [X introduction thread](https://x.com/_andnlq/status/2135407508252745887)
+
 ## Evidence
 - Contract: https://testnet.bscscan.com/address/0x93F12d27Ac279F764bf31072045F35B1918295Ff
 - 7 successful end-to-end FHE checks: five true/false outcomes decrypted with an authorized reader, plus two NOT_ENTITLED access-control outcomes.

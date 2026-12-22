@@ -29,6 +29,10 @@ jobs:
           cp index.html _site/
           cp web/index.html web/evidence.js web/verifier.js _site/web/
           cp -R interactive/dist _site/interactive/
+          mkdir -p _site/pitch
+          cp pitch/index.html _site/pitch/
+          curl -fLsS --retry 3 'https://github.com/nlq-design/caillou-zama-confidential-allowance/releases/download/v0.1.0-testnet/Caillou-Zama-Pitch.mp4' -o _site/pitch/Caillou-Zama-Pitch.mp4
+          echo '049e06c753836c7269e530cc5c6666c2b1169adb2374a75cb55b5e8e31b67938  _site/pitch/Caillou-Zama-Pitch.mp4' | sha256sum --check
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:
